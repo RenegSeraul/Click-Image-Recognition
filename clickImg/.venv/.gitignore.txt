@@ -1,0 +1,2 @@
+# created by virtualenv automatically (One asterisks gets all files ignroe)
+*
